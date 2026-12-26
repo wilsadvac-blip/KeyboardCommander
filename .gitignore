@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.vs/
+work/
+outputs/
+*.user
+*.suo
+*.log
+settings.json*
